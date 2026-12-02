@@ -4,12 +4,7 @@ This is a Zephyr-based implementation of the temperature and humidity monitor pr
 
 ## Usage
 
-From the command line, you'll need to pull in the [note-c](https://github.com/blues/note-c) and [notecard-env-var-manager](https://github.com/blues/notecard-env-var-manager) submodules that the firmware depends on:
-
-```sh
-$ git submodule update --init 18-temperature-and-humidity-monitor/firmware/zephyr/src/note-c
-$ git submodule update --init 18-temperature-and-humidity-monitor/firmware/zephyr/src/notecard_env_var_manager
-```
+The firmware depends on [note-c](https://github.com/blues/note-c) and [notecard-env-var-manager](https://github.com/blues/notecard-env-var-manager). Copies of both are included in `src/note-c` and `src/notecard_env_var_manager`, so there's nothing to download.
 
 To build, flash, and debug the firmware, you will need
 

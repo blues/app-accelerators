@@ -52,8 +52,6 @@ Starnote for Iridium, (nRF) Adafruit Feather nRF52840.
 
 `accelerator-archive/` holds 01 to 50, older: PlatformIO, Zephyr, MicroPython
 and CircuitPython firmware, some with a Next.js web app or JSONata routes.
-Their `git submodule` steps no longer work: `.gitmodules` lists paths that do
-not exist.
 
 ## Structure of an accelerator
 
