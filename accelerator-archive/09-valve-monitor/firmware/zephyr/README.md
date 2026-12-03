@@ -14,11 +14,7 @@ Follow the [hardware setup guide](../../#hardware). You will also need an [STLIN
 
 ### Firmware
 
-From the command line, you'll need to pull in the [note-c](https://github.com/blues/note-c) submodule that the firmware depends on for Notecard communication:
-
-```sh
-git submodule update --init 09-valve-monitor/firmware/zephyr/note-c
-```
+The firmware uses [note-c](https://github.com/blues/note-c) for Notecard communication. A copy is included in the `note-c` folder next to this README, so there's nothing to download.
 
 To build, flash, and debug the firmware, you will need
 

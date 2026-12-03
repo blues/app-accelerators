@@ -23,3 +23,26 @@ Each accelerator:
   * We show you how to get the data to a useful place to view, which sometimes is a web dashboard, and sometimes is SMS alerts.
 * 📘 **Is free to copy, fork, and build upon.**
   * This repository uses the Apache 2.0 license, which means each accelerator is free for personal and commercial use.
+
+## Using with AI coding agents
+
+[AGENTS.md](AGENTS.md) tells AI coding agents what the accelerators are, how
+they are structured, how to build and adapt one, and mistakes to avoid. Agents
+read it automatically when they work inside a clone of this repository.
+
+If you copy one accelerator into your own project, copy AGENTS.md with it and
+add this line to your project's `AGENTS.md`, pointing at wherever you saved the
+copy:
+
+    Before writing code that uses Notecard, follow @path/to/AGENTS.md
+
+Put a backslash before each space in the path: an unescaped space ends the
+path, and Claude Code skips a path it can't find without saying so.
+
+Claude Code loads the file when the session starts. Codex, Cursor and GitHub
+Copilot see the line as an instruction to read the file. If your project also
+has a `CLAUDE.md`, Claude Code reads it instead of `AGENTS.md`, so make sure it
+contains the line `@AGENTS.md`.
+
+For Notecard API docs and request validation, also connect the
+[Blues Expert MCP](https://dev.blues.io/tools-and-sdks/generative-ai-tools/blues-expert-mcp/).

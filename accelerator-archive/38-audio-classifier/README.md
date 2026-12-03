@@ -134,10 +134,6 @@ Here, the model predicted that the faucet was running with a probability of 96%.
 
 With the model trained and Notehub configured, it's time to build and flash the classifier firmware onto the Swan.
 
-1. From the command line, pull in the [notecard-env-var-manager](https://github.com/blues/notecard-env-var-manager) submodule that the firmware depends on:
-    ```sh
-    $ git submodule update --init 38-audio-classifier/classifier/lib/notecard_env_var_manager
-    ```
 1. Use VS Code to open the directory `38-audio-classifier/classifier`.
 1. In the file explorer, open `main.cpp` and uncomment this line: `// #define PRODUCT_UID "com.my-company.my-name:my-project"`. Replace `com.my-company.my-name:my-project` with the [ProductUID of the Notehub project](https://dev.blues.io/notehub/notehub-walkthrough/#finding-a-productuid) you created in [Notehub Setup](#notehub-setup).
 1. You will also need to add the header file for your classifier in `main.cpp`:
